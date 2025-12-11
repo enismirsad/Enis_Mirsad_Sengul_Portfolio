@@ -1,0 +1,1 @@
+I use ffmpeg.exe to voice and video collab but I can't push it if you want to use this you have to download ffmpeg.exe and put it together with Youtube Downloader in the same file.
